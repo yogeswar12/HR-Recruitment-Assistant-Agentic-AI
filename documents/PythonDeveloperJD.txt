@@ -1,0 +1,19 @@
+Python Developer Job Description
+
+Required Skills:
+- Python
+- SQL
+- Git
+
+Preferred Skills:
+- Docker
+- FastAPI
+- AWS
+
+Responsibilities:
+- Develop backend applications
+- Build REST APIs
+- Write clean and maintainable code
+
+Experience Required:
+2+ years
